@@ -6,6 +6,7 @@
 </head>
 <body>
 <h1>我的博客</h1>
+<p><a th:href="@{/articles/new}">发表新文章</a></p>
 <ul>
     <li th:each="article : ${articles}">
         <h3 th:text="${article.title}">标题</h3>

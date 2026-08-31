@@ -20,4 +20,8 @@ public class ArticleRepository {
     public List<Article> findAll() {
         return articles;
     }
+    public void save(Article article) {
+        articles.add(article);   // 把新文章加进列表（现在是内存，重启就没了）
+    }
+
 }
